@@ -1,16 +1,14 @@
-# caffe
+# Café point of sale
 
-A new Flutter project.
+Flutter application for managing customer orders, checkout and reporting in a café. The point-of-sale screen and order workflow share a local SQLite database, so records stay on the device.
 
-## Getting Started
+## How the app is organized
 
-This project is a starting point for a Flutter application.
+- [Features](lib/features) groups customer entry, orders, invoices, reporting, administration and backups.
+- [Database](lib/core/database) defines the tables, seed data and migrations.
+- [Routing](lib/core/router) connects the screens with go_router. Riverpod manages application state.
+- PDF and printing packages support invoice output.
 
-A few resources to get you started if this is your first Flutter project:
+## Run locally
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Use Flutter with Dart 3.10.4 or a compatible later Dart 3 release. From the project root, run `flutter pub get` and `flutter run` on a supported native device. Use sample transactions when trying the reports and backup workflow.
